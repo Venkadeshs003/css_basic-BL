@@ -1,0 +1,25 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  height: 200vh;
+}
+.container {
+  border: 2px solid black;
+  position: relative;
+  display: inline-block;
+  padding: 20px;
+}
+.box {
+  height: 100px;
+  width: 100px;
+  border: 2px solid black;
+  margin-bottom: 20px;
+  background-color: blanchedalmond;
+}
+.box3 {
+  position: sticky;
+  background: linear-gradient(blanchedalmond, white);
+}
